@@ -34,7 +34,7 @@ const Dashboard = () => {
 
             <p className="path-name">{navigate.pathname}</p>
 
-            <div className="ag-theme-alpine" style={{ height: 400, width: '50%' }}>
+            <div className="ag-theme-alpine" style={{ height: 400, width: '70%' }}>
                 <div style={{ height: 500 }}>
                     <AgGridReact
                         rowData={rowData}
